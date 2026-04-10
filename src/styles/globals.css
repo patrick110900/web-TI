@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ======================================
+   OCEAN-TECH FUTURISM — SI-TI UNPATTI
+   ====================================== */
+
+:root {
+  --navy:   #020B18;
+  --deep:   #061A30;
+  --ocean:  #0A2540;
+  --teal:   #00C6BE;
+  --cyan:   #00E5FF;
+  --lime:   #C6F135;
+  --amber:  #FFB800;
+  --coral:  #FF5C5C;
+  --violet: #7C3AED;
+  --white:  #FFFFFF;
+  --muted:  rgba(255,255,255,0.55);
+  --grad-teal:  linear-gradient(135deg,#00C6BE 0%,#00E5FF 100%);
+  --grad-amber: linear-gradient(135deg,#FFB800 0%,#FF8A00 100%);
+  --grad-lime:  linear-gradient(135deg,#C6F135 0%,#8FE000 100%);
+  --glow-teal:  0 0 40px rgba(0,198,190,0.35);
+  --glow-amber: 0 0 40px rgba(255,184,0,0.35);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+html{scroll-behavior:smooth}
+body{font-family:'Cabinet Grotesk','DM Sans',system-ui,sans-serif;background:var(--navy);color:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4,h5,h6{font-family:'Syne','Plus Jakarta Sans',system-ui,sans-serif;font-weight:700}
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:var(--navy)}
+::-webkit-scrollbar-thumb{background:var(--teal);border-radius:4px}
